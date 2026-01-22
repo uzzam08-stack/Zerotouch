@@ -1,0 +1,15 @@
+{
+  "manifest_version": 3,
+  "name": "Gestura",
+  "version": "7.0",
+  "description": "Control Slides and YouTube with Hands",
+  "permissions": ["activeTab", "scripting"],
+  "host_permissions": ["<all_urls>"],
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["hands.js", "content.js"],
+      "world": "MAIN"
+    }
+  ]
+}
